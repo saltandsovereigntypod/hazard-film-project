@@ -2,6 +2,8 @@
 
 A responsive, accessible, single-page static website concept based on the public content of hazardfilmproject.org.
 
+This revision uses Hazard Film Project's original logo orange (`#F47521`) as its visual anchor, supported only by lighter and deeper orange-derived tones, warm paper, and soft brown neutrals. The calmer editorial typography, modest motion, tactile shapes, and softened calls to action are intended to feel artistic, human, equitable, and quietly confident.
+
 ## Files
 - `index.html`
 - `styles.css`
