@@ -53,10 +53,15 @@ button, input, select, textarea { font: inherit; }
 .brand {
   display: inline-flex;
   align-items: center;
-  gap: .8rem;
-  text-decoration: none;
-  font-weight: 700;
-  letter-spacing: -.02em;
+  flex-shrink: 0;
+}
+
+.brand-logo {
+  display: block;
+  width: auto;
+  height: 54px;
+  max-width: 260px;
+  object-fit: contain;
 }
 .brand-mark { display: inline-grid; grid-template-columns: repeat(3, 6px); gap: 3px; transform: skew(-10deg); }
 .brand-mark span { width: 6px; height: 24px; display: block; background: var(--orange-deep); border-radius: 1px; }
@@ -68,6 +73,7 @@ button, input, select, textarea { font: inherit; }
 .site-nav > a:not(.button):hover { border-color: var(--orange); }
 .menu-button { display: none; color: var(--ink); background: none; border: 0; width: 44px; height: 44px; padding: 10px; }
 .menu-button span:not(.sr-only) { display: block; height: 2px; background: currentColor; margin: 7px 0; }
+
 
 .button {
   display: inline-flex;
@@ -267,6 +273,7 @@ button, input, select, textarea { font: inherit; }
 .footer-links { display: flex; flex-wrap: wrap; gap: 1rem 2rem; }
 .footer-links a { text-decoration: none; }
 .footer-bottom { grid-column: 1/-1; display: flex; justify-content: space-between; padding-top: 2rem; border-top: 1px solid rgba(255,250,242,.25); color: rgba(255,250,242,.66); font-size: .8rem; }
+.footer-logo { display: block; width: 240px; max-width: 100%; height: auto; margin-bottom: 1rem; }
 
 .reveal { opacity: 0; transform: translateY(12px); transition: opacity .65s ease, transform .65s ease; }
 .reveal.visible { opacity: 1; transform: none; }
@@ -302,4 +309,11 @@ button, input, select, textarea { font: inherit; }
   .news-list a span:first-child { grid-column: 1/-1; }
   .site-footer { grid-template-columns: 1fr; }
   .footer-bottom { flex-direction: column; gap: .4rem; }
+}
+
+@media (max-width: 700px) {
+  .brand-logo {
+    height: 42px;
+    max-width: 190px;
+  }
 }
