@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-100 -100 200 200" role="img" aria-label="re/Frame Film Institute aperture mark">
+  <defs>
+    <clipPath id="rf-circle"><circle r="96"/></clipPath>
+    <mask id="rf-gaps" maskUnits="userSpaceOnUse" x="-100" y="-100" width="200" height="200">
+      <circle r="96" fill="#fff"/>
+      <path d="M0 -31.5 L200.48 84.25 M27.28 -15.75 L27.28 215.75 M27.28 15.75 L-173.21 131.5 M0 31.5 L-200.48 -84.25 M-27.28 15.75 L-27.28 -215.75 M-27.28 -15.75 L173.21 -131.5" stroke="#000" stroke-width="6.5" fill="none"/>
+      <path d="M0 -31.5 L27.28 -15.75 L27.28 15.75 L0 31.5 L-27.28 15.75 L-27.28 -15.75Z" stroke="#000" stroke-width="6.5" fill="#000"/>
+    </mask>
+  </defs>
+  <g clip-path="url(#rf-circle)" mask="url(#rf-gaps)">
+    <path fill="#CDAE7E" d="M0 -31.5 L27.28 -15.75 L373.69 184.25 L346.41 -231.5Z"/>
+    <path fill="#5FB89F" d="M27.28 -15.75 L27.28 15.75 L27.28 415.75 L373.69 184.25Z"/>
+    <path fill="#C77D8E" d="M27.28 15.75 L0 31.5 L-346.41 231.5 L27.28 415.75Z"/>
+    <path fill="#CDAE7E" d="M0 31.5 L-27.28 15.75 L-373.69 -184.25 L-346.41 231.5Z"/>
+    <path fill="#5FB89F" d="M-27.28 15.75 L-27.28 -15.75 L-27.28 -415.75 L-373.69 -184.25Z"/>
+    <path fill="#C77D8E" d="M-27.28 -15.75 L0 -31.5 L346.41 -231.5 L-27.28 -415.75Z"/>
+  </g>
+  <path fill="#3E2541" d="M0 -26 L22.5 -13 L22.5 13 L0 26 L-22.5 13 L-22.5 -13Z"/>
+</svg>
