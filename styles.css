@@ -328,15 +328,14 @@ h1 em, h2 em, .grant-callout h3 em { font-weight: 400; font-style: italic; }
 
 /* ---------- About: team ---------- */
 .team-section { background: var(--cream); }
-.team-grid { max-width: var(--max); margin: auto; display: grid; grid-template-columns: .8fr .8fr 1.4fr; gap: 1.2rem; }
+.team-grid { max-width: var(--max); margin: auto; display: grid; grid-template-columns: minmax(0, .75fr) minmax(0, 1.5fr); gap: 1.2rem; }
 .leader-card, .board-card { background: var(--paper); border: 1px solid var(--line); padding: 1rem; }
-.leader-portrait { aspect-ratio: .82; display: flex; align-items: flex-end; padding: 1.2rem; font-size: 3rem; font-weight: 700; line-height: 1; color: var(--cream); }
+.leader-portrait { aspect-ratio: 1.15; display: flex; align-items: flex-end; padding: 1.2rem; font-size: 3rem; font-weight: 700; line-height: 1; color: var(--cream); }
 .leader-one { background: linear-gradient(160deg, var(--rose) 0 40%, var(--plum) 40.5%); }
-.leader-two { background: linear-gradient(200deg, var(--teal) 0 40%, var(--plum) 40.5%); }
 .leader-card h3 { font-size: 1.45rem; line-height: 1.1; color: var(--plum); margin: 1.2rem 0 .2rem; }
 .leader-card p { margin: 0 0 1rem; color: var(--muted); text-transform: uppercase; letter-spacing: .1em; font-size: .72rem; }
 .board-card { padding: 2rem; }
-.board-card ul { list-style: none; padding: 0; margin: 1.5rem 0 2rem; }
+.board-card ul { list-style: none; padding: 0; margin: 1.5rem 0 0; }
 .board-card li { display: flex; justify-content: space-between; gap: 1rem; padding: 1rem 0; border-bottom: 1px solid var(--line); color: var(--plum); }
 .board-card li span { color: var(--muted); font-size: .82rem; text-align: right; }
 
